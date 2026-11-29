@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { map } from 'rxjs';
 import { RunningLineService } from '../running-line.service';
 
@@ -6,6 +6,7 @@ import { RunningLineService } from '../running-line.service';
   selector: 'lcd-subtitle',
   templateUrl: './subtitle.component.html',
   styleUrl: './subtitle.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false,
 })
 export class SubtitleComponent {

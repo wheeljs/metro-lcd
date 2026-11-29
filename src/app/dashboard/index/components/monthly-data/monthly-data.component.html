@@ -4,7 +4,7 @@
       <nz-card
         [nzBordered]="false"
         [class.ant-card--inline-actions]="data.news.cities?.length || data.off?.cities"
-        [nzActions]="[newCityTpl, offCityTpl] | withValue: [data.news.cities, data.off?.cities]"
+        [nzActions]="[newCityTpl, offCityTpl] | withValue: [data.news.cities, $safeNavigationMigration(data.off?.cities)]"
       >
         <md-statistic-item
           nzTitle="城市"
@@ -51,7 +51,7 @@
         class="ant-card--inline-actions"
         [nzActions]="[newLinesTpl, offLinesTpl] | withValue: [
           [data.news.lines.count > 0, data.news.segments.count > 0],
-          [data.off?.lines?.count! > 0, data.off?.segments?.count! > 0]
+          [$safeNavigationMigration(data.off?.lines?.count)! > 0, $safeNavigationMigration(data.off?.segments?.count)! > 0]
         ]"
       >
         <md-statistic-item
@@ -127,7 +127,7 @@
       <nz-card
         [nzBordered]="false"
         class="ant-card--inline-actions"
-        [nzActions]="[newOperationLengthTpl, offOperationLengthTpl] | withValue: [data.news.operationLength, data.off?.operationLength]"
+        [nzActions]="[newOperationLengthTpl, offOperationLengthTpl] | withValue: [data.news.operationLength, $safeNavigationMigration(data.off?.operationLength)]"
       >
         <md-statistic-item
           nzTitle="运营里程"
@@ -216,8 +216,8 @@
 
     <nz-card [nzBordered]="false" class="ant-card--inline-actions" [nzActions]="
       [inStationCapacityQoQ, inStationCapacityYoY] | withValue: [
-        [data.inStationCapacityVM?.compareLastMonth, data.inStationCapacityVM?.compareLastMonthPercent],
-        [data.inStationCapacityVM?.compareLastYear, data.inStationCapacityVM?.compareLastYearPercent]
+        [$safeNavigationMigration(data.inStationCapacityVM?.compareLastMonth), $safeNavigationMigration(data.inStationCapacityVM?.compareLastMonthPercent)],
+        [$safeNavigationMigration(data.inStationCapacityVM?.compareLastYear), $safeNavigationMigration(data.inStationCapacityVM?.compareLastYearPercent)]
       ]
     ">
       <div class="md-monthly-data__item--with-chart">
@@ -287,8 +287,8 @@
 
     <nz-card [nzBordered]="false" class="ant-card--inline-actions" [nzActions]="
       [passengerStrongQoQ, passengerStrongYoY] | withValue: [
-        [data.passengerStrongVM?.compareLastMonth, data.passengerStrongVM?.compareLastMonthPercent],
-        [data.passengerStrongVM?.compareLastYear, data.passengerStrongVM?.compareLastYearPercent]
+        [$safeNavigationMigration(data.passengerStrongVM?.compareLastMonth), $safeNavigationMigration(data.passengerStrongVM?.compareLastMonthPercent)],
+        [$safeNavigationMigration(data.passengerStrongVM?.compareLastYear), $safeNavigationMigration(data.passengerStrongVM?.compareLastYearPercent)]
       ]
     ">
       <div class="md-monthly-data__item--with-chart md-monthly-data__item--passenger-strong">
@@ -464,7 +464,7 @@
     @if (data.metroVolume?.lines) {
       <ng-container *ngTemplateOutlet="volumeItem; context: {
         volumeName: '地铁、轻轨',
-        volumeSubtitle: data.metroVolume?.cities + '个城市',
+        volumeSubtitle: $safeNavigationMigration(data.metroVolume?.cities) + '个城市',
         volume: data.metroVolume,
         volumeCompare: data.metroVolumeCompare,
         unit: '亿'
@@ -483,7 +483,7 @@
     @if (data.monorailVolume?.lines) {
       <ng-container *ngTemplateOutlet="volumeItem; context: {
         volumeName: '单轨、磁浮、市域快速轨道交通',
-        volumeSubtitle: data.monorailVolume?.cities + '个城市',
+        volumeSubtitle: $safeNavigationMigration(data.monorailVolume?.cities) + '个城市',
         volume: data.monorailVolume,
         volumeCompare: data.monorailVolumeCompare,
         unit: '万'
@@ -502,7 +502,7 @@
     @if (data.tramVolume?.lines) {
       <ng-container *ngTemplateOutlet="volumeItem; context: {
         volumeName: '有轨电车、自动导向轨道',
-        volumeSubtitle: data.tramVolume?.cities + '个城市',
+        volumeSubtitle: $safeNavigationMigration(data.tramVolume?.cities) + '个城市',
         volume: data.tramVolume,
         volumeCompare: data.tramVolumeCompare,
         unit: '万'

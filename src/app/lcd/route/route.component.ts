@@ -1,4 +1,4 @@
-import { Component, ViewEncapsulation, Input } from '@angular/core';
+import { Component, ViewEncapsulation, Input, ChangeDetectionStrategy } from '@angular/core';
 import type { RunningLine, RunningLineStation } from '../types';
 
 @Component({
@@ -10,6 +10,7 @@ import type { RunningLine, RunningLineStation } from '../types';
     '[style.--rest-station-count]': `stations.length - 1`,
   },
   encapsulation: ViewEncapsulation.Emulated,
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false,
 })
 export class RouteComponent {

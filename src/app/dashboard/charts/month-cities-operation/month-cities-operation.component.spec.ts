@@ -1,8 +1,12 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
 import { NgxEchartsDirective, provideEchartsCore } from 'ngx-echarts';
-import type { DatasetComponentOption, ECElementEvent } from 'echarts';
+import { NzButtonModule } from 'ng-zorro-antd/button';
+import { NzIconModule } from 'ng-zorro-antd/icon';
+import type { ECElementEvent } from 'echarts/core';
+import type { DatasetComponentOption } from 'echarts/components';
 import echarts from '../../../shared/echarts/custom-echarts';
+import { DrilldownableChartComponent } from '../drilldownable-chart/drilldownable-chart.component';
 import { MonthCitiesBarChartComponent } from './month-cities-operation.component';
 
 describe('MonthCitiesBarChartComponent', () => {
@@ -11,8 +15,8 @@ describe('MonthCitiesBarChartComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [NgxEchartsDirective],
-      declarations: [MonthCitiesBarChartComponent],
+      imports: [NgxEchartsDirective, NzButtonModule, NzIconModule],
+      declarations: [MonthCitiesBarChartComponent, DrilldownableChartComponent],
       providers: [
         provideEchartsCore({ echarts }),
       ],
@@ -58,7 +62,7 @@ describe('MonthCitiesBarChartComponent', () => {
 
   it('should show back button when drilldowned', async () => {
     await fixture.whenStable();
-    component.onChartClick({
+    component.drilldownableChart.onChartClick({
       value: {
         id: 'shanghai',
         drilldownable: true,
@@ -67,7 +71,7 @@ describe('MonthCitiesBarChartComponent', () => {
     fixture.detectChanges();
     await fixture.whenStable();
 
-    const backButton = fixture.debugElement.query(By.css('.toolbars button')).nativeElement as HTMLElement;
+    const backButton = fixture.debugElement.query(By.css('.md-drilldownable-chart__toolbars button')).nativeElement as HTMLElement;
     expect(backButton).toBeTruthy();
   });
 });

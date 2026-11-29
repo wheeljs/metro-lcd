@@ -1,4 +1,4 @@
-import { Component, Input } from '@angular/core';
+import { Component, Input, ChangeDetectionStrategy } from '@angular/core';
 import type { Observable } from 'rxjs';
 import { filter, map } from 'rxjs/operators';
 import { faAngleRight } from '@fortawesome/free-solid-svg-icons';
@@ -10,6 +10,7 @@ import type { RunningLine, RunningLineStation } from '../types';
   selector: 'lcd-header',
   templateUrl: './header.component.html',
   styleUrl: './header.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false,
 })
 export class HeaderComponent {

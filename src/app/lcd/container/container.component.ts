@@ -1,4 +1,4 @@
-import { Component, HostBinding, Input } from '@angular/core';
+import { Component, HostBinding, Input, ChangeDetectionStrategy } from '@angular/core';
 import { Subject, combineLatestWith, tap } from 'rxjs';
 import { type Line } from '../types';
 import { RunningLineService } from '../running-line.service';
@@ -11,6 +11,7 @@ import { ContainerConfigService } from '../container-config.service';
   host: {
     '[style.--foreground-color]': `line.ui.foregroundColor || '#000'`,
   },
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false,
 })
 export class ContainerComponent {

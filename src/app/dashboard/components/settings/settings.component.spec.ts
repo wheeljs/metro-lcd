@@ -1,5 +1,5 @@
 import { ComponentFixture, TestBed, fakeAsync, tick } from '@angular/core/testing';
-import { Component, TemplateRef, ViewChild } from '@angular/core';
+import { Component, TemplateRef, ViewChild, ChangeDetectionStrategy } from '@angular/core';
 import { By } from '@angular/platform-browser';
 import { NgClickOutsideDirective } from 'ng-click-outside2';
 import { NzDividerComponent } from 'ng-zorro-antd/divider';
@@ -15,6 +15,7 @@ import { SettingsComponent } from './settings.component';
     </ng-template>
     <md-settings [settings]="template"></md-settings>
   `,
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false,
 })
 class TestHostComponent {
