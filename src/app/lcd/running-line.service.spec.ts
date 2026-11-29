@@ -6,7 +6,9 @@ describe('RunningLineService', () => {
   let service: RunningLineService;
 
   beforeEach(() => {
-    TestBed.configureTestingModule({});
+    TestBed.configureTestingModule({
+      providers: [RunningLineService],
+    });
     service = TestBed.inject(RunningLineService);
   });
 
