@@ -1,0 +1,641 @@
+{
+  "year": 2026,
+  "month": 11,
+  "cityCount": 54,
+  "lines": 353,
+  "operationLength": 12076.1,
+  "runs": 3743000.0,
+  "passengerCapacity": {
+    "value": 2930000000.0,
+    "compareLastMonth": 2677000.0,
+    "compareLastMonthPercent": 0.028,
+    "compareLastYear": 3369000.0,
+    "compareLastYearPercent": 0.036
+  },
+  "inStationCapacity": 1730000000.0,
+  "passengerStrong": {
+    "value": 0.818
+  },
+  "largeVolume": {
+    "lines": null,
+    "operationLength": null,
+    "passengerCapacity": null,
+    "inStationCapacity": null
+  },
+  "metroVolume": {
+    "cities": 43,
+    "lines": 290,
+    "operationLength": 10438.5,
+    "passengerCapacity": 2820000000.0,
+    "inStationCapacity": 1660000000.0
+  },
+  "mediumVolume": {
+    "lines": null,
+    "operationLength": null,
+    "passengerCapacity": null,
+    "inStationCapacity": null
+  },
+  "monorailVolume": {
+    "cities": 18,
+    "lines": 28,
+    "operationLength": 1080.9,
+    "passengerCapacity": 94650000,
+    "inStationCapacity": 61910000
+  },
+  "smallVolume": {
+    "lines": null,
+    "operationLength": null,
+    "passengerCapacity": null,
+    "inStationCapacity": null
+  },
+  "tramVolume": {
+    "cities": 19,
+    "lines": 35,
+    "operationLength": 556.7,
+    "passengerCapacity": 11420000,
+    "inStationCapacity": 10860000
+  },
+  "news": {
+    "cities": [],
+    "operationLength": 83.6,
+    "lines": {
+      "count": 3,
+      "detail": [
+        {
+          "ch": "重庆市轨道交通15号线（井口至两江影视城段）",
+          "cityCh": "重庆",
+          "cityEn": "chongqing"
+        },
+        {
+          "ch": "天津市轨道交通8号线",
+          "cityCh": "天津",
+          "cityEn": "tianjin"
+        },
+        {
+          "ch": "乌鲁木齐市轨道交通2号线一期（北段）",
+          "cityCh": "乌鲁木齐",
+          "cityEn": "wulumuqi"
+        }
+      ]
+    },
+    "segments": {
+      "count": 0,
+      "detail": null
+    }
+  },
+  "off": {
+    "operationLength": 0,
+    "lines": {
+      "detail": null,
+      "count": 0
+    }
+  },
+  "id": "2026-11",
+  "days": 30,
+  "originLink": "https://mp.weixin.qq.com/s/196qadj7b3pSx1Uksel67g",
+  "cities": [
+    {
+      "id": "beijing",
+      "number": 1,
+      "city": "北京",
+      "lines": 30,
+      "operationLength": 909.0,
+      "passengerCapacity": 300440000.0,
+      "inStationCapacity": 167758000.0,
+      "passengerStrong": 1.1
+    },
+    {
+      "id": "shanghai",
+      "number": 2,
+      "city": "上海",
+      "lines": 22,
+      "operationLength": 881.5,
+      "passengerCapacity": 315649000.0,
+      "inStationCapacity": 176715000.0,
+      "passengerStrong": 1.19
+    },
+    {
+      "id": "guangzhou",
+      "number": 3,
+      "city": "广州",
+      "lines": 22,
+      "operationLength": 772.6,
+      "passengerCapacity": 290841000.0,
+      "inStationCapacity": 157269000.0,
+      "passengerStrong": 1.25
+    },
+    {
+      "id": "chengdu",
+      "number": 4,
+      "city": "成都",
+      "lines": 17,
+      "operationLength": 719.6,
+      "passengerCapacity": 198098000.0,
+      "inStationCapacity": 108117000.0,
+      "passengerStrong": 0.92
+    },
+    {
+      "id": "shenzhen",
+      "number": 5,
+      "city": "深圳",
+      "lines": 18,
+      "operationLength": 653.7,
+      "passengerCapacity": 301623000.0,
+      "inStationCapacity": 171741000.0,
+      "passengerStrong": 1.54
+    },
+    {
+      "id": "wuhan",
+      "number": 6,
+      "city": "武汉",
+      "lines": 16,
+      "operationLength": 624.0,
+      "passengerCapacity": 131083000.0,
+      "inStationCapacity": 80050000.0,
+      "passengerStrong": 0.7
+    },
+    {
+      "id": "chongqing",
+      "number": 7,
+      "city": "重庆",
+      "lines": 12,
+      "operationLength": 560.3,
+      "passengerCapacity": 123748000.0,
+      "inStationCapacity": 73011000.0,
+      "passengerStrong": 0.76
+    },
+    {
+      "id": "nanjing",
+      "number": 8,
+      "city": "南京",
+      "lines": 16,
+      "operationLength": 556.8,
+      "passengerCapacity": 113037000.0,
+      "inStationCapacity": 60831000.0,
+      "passengerStrong": 0.68
+    },
+    {
+      "id": "hangzhou",
+      "number": 9,
+      "city": "杭州",
+      "lines": 12,
+      "operationLength": 516.0,
+      "passengerCapacity": 131989000.0,
+      "inStationCapacity": 80153000.0,
+      "passengerStrong": 0.85
+    },
+    {
+      "id": "xian",
+      "number": 10,
+      "city": "西安",
+      "lines": 12,
+      "operationLength": 404.1,
+      "passengerCapacity": 123086000.0,
+      "inStationCapacity": 77045000.0,
+      "passengerStrong": 1.02
+    },
+    {
+      "id": "tianjin",
+      "number": 11,
+      "city": "天津",
+      "lines": 12,
+      "operationLength": 393.7,
+      "passengerCapacity": 57614000.0,
+      "inStationCapacity": 35458000.0,
+      "passengerStrong": 0.51
+    },
+    {
+      "id": "zhengzhou",
+      "number": 12,
+      "city": "郑州",
+      "lines": 12,
+      "operationLength": 382.7,
+      "passengerCapacity": 71668000.0,
+      "inStationCapacity": 42000000.0,
+      "passengerStrong": 0.62
+    },
+    {
+      "id": "qingdao",
+      "number": 13,
+      "city": "青岛",
+      "lines": 9,
+      "operationLength": 374.0,
+      "passengerCapacity": 41093000.0,
+      "inStationCapacity": 27940000.0,
+      "passengerStrong": 0.37
+    },
+    {
+      "id": "suzhou",
+      "number": 14,
+      "city": "苏州",
+      "lines": 11,
+      "operationLength": 355.4,
+      "passengerCapacity": 60299000.0,
+      "inStationCapacity": 35302000.0,
+      "passengerStrong": 0.57
+    },
+    {
+      "id": "shenyang",
+      "number": 15,
+      "city": "沈阳",
+      "lines": 12,
+      "operationLength": 314.2,
+      "passengerCapacity": 60118000.0,
+      "inStationCapacity": 37868000.0,
+      "passengerStrong": 0.84
+    },
+    {
+      "id": "ningbo",
+      "number": 16,
+      "city": "宁波",
+      "lines": 9,
+      "operationLength": 296.8,
+      "passengerCapacity": 36625000.0,
+      "inStationCapacity": 20414000.0,
+      "passengerStrong": 0.41
+    },
+    {
+      "id": "hefei",
+      "number": 17,
+      "city": "合肥",
+      "lines": 8,
+      "operationLength": 275.5,
+      "passengerCapacity": 64410000.0,
+      "inStationCapacity": 39400000.0,
+      "passengerStrong": 0.78
+    },
+    {
+      "id": "dalian",
+      "number": 18,
+      "city": "大连",
+      "lines": 6,
+      "operationLength": 237.1,
+      "passengerCapacity": 19911000.0,
+      "inStationCapacity": 14905000.0,
+      "passengerStrong": 0.28
+    },
+    {
+      "id": "changsha",
+      "number": 19,
+      "city": "长沙",
+      "lines": 7,
+      "operationLength": 230.6,
+      "passengerCapacity": 82834000.0,
+      "inStationCapacity": 45843000.0,
+      "passengerStrong": 1.2
+    },
+    {
+      "id": "jinan",
+      "number": 20,
+      "city": "济南",
+      "lines": 7,
+      "operationLength": 217.9,
+      "passengerCapacity": 34472000.0,
+      "inStationCapacity": 21642000.0,
+      "passengerStrong": 0.53
+    },
+    {
+      "id": "changchun",
+      "number": 21,
+      "city": "长春",
+      "lines": 8,
+      "operationLength": 194.1,
+      "passengerCapacity": 30858000.0,
+      "inStationCapacity": 20136000.0,
+      "passengerStrong": 0.53
+    },
+    {
+      "id": "kunming",
+      "number": 22,
+      "city": "昆明",
+      "lines": 6,
+      "operationLength": 165.9,
+      "passengerCapacity": 22366000.0,
+      "inStationCapacity": 16211000.0,
+      "passengerStrong": 0.45
+    },
+    {
+      "id": "nanchang",
+      "number": 23,
+      "city": "南昌",
+      "lines": 4,
+      "operationLength": 160.2,
+      "passengerCapacity": 33807000.0,
+      "inStationCapacity": 20561000.0,
+      "passengerStrong": 0.7
+    },
+    {
+      "id": "foshan",
+      "number": 24,
+      "city": "佛山",
+      "lines": 6,
+      "operationLength": 153.1,
+      "passengerCapacity": 17884000.0,
+      "inStationCapacity": 12667000.0,
+      "passengerStrong": 0.41
+    },
+    {
+      "id": "guiyang",
+      "number": 25,
+      "city": "贵阳",
+      "lines": 4,
+      "operationLength": 146.5,
+      "passengerCapacity": 22070000.0,
+      "inStationCapacity": 15309000.0,
+      "passengerStrong": 0.5
+    },
+    {
+      "id": "fuzhou",
+      "number": 26,
+      "city": "福州",
+      "lines": 5,
+      "operationLength": 143.9,
+      "passengerCapacity": 29536000.0,
+      "inStationCapacity": 19928000.0,
+      "passengerStrong": 0.68
+    },
+    {
+      "id": "nanning",
+      "number": 27,
+      "city": "南宁",
+      "lines": 5,
+      "operationLength": 132.5,
+      "passengerCapacity": 30310000.0,
+      "inStationCapacity": 18593000.0,
+      "passengerStrong": 0.76
+    },
+    {
+      "id": "wuxi",
+      "number": 28,
+      "city": "无锡",
+      "lines": 4,
+      "operationLength": 110.8,
+      "passengerCapacity": 22133000.0,
+      "inStationCapacity": 14765000.0,
+      "passengerStrong": 0.67
+    },
+    {
+      "id": "xiamen",
+      "number": 29,
+      "city": "厦门",
+      "lines": 3,
+      "operationLength": 98.4,
+      "passengerCapacity": 27913000.0,
+      "inStationCapacity": 19226000.0,
+      "passengerStrong": 0.95
+    },
+    {
+      "id": "dongguan",
+      "number": 30,
+      "city": "东莞",
+      "lines": 2,
+      "operationLength": 95.3,
+      "passengerCapacity": 9331000.0,
+      "inStationCapacity": 7951000.0,
+      "passengerStrong": 0.33
+    },
+    {
+      "id": "xuzhou",
+      "number": 31,
+      "city": "徐州",
+      "lines": 4,
+      "operationLength": 95.1,
+      "passengerCapacity": 9931000.0,
+      "inStationCapacity": 6900000.0,
+      "passengerStrong": 0.35
+    },
+    {
+      "id": "haerbin",
+      "number": 32,
+      "city": "哈尔滨",
+      "lines": 3,
+      "operationLength": 91.6,
+      "passengerCapacity": 31751000.0,
+      "inStationCapacity": 20596000.0,
+      "passengerStrong": 1.16
+    },
+    {
+      "id": "shijiazhuang",
+      "number": 33,
+      "city": "石家庄",
+      "lines": 3,
+      "operationLength": 74.3,
+      "passengerCapacity": 14751000.0,
+      "inStationCapacity": 10236000.0,
+      "passengerStrong": 0.66
+    },
+    {
+      "id": "shaoxing",
+      "number": 34,
+      "city": "绍兴",
+      "lines": 3,
+      "operationLength": 64.5,
+      "passengerCapacity": 4123000.0,
+      "inStationCapacity": 2502000.0,
+      "passengerStrong": 0.21
+    },
+    {
+      "id": "nantong",
+      "number": 35,
+      "city": "南通",
+      "lines": 2,
+      "operationLength": 58.8,
+      "passengerCapacity": 3996000.0,
+      "inStationCapacity": 3227000.0,
+      "passengerStrong": 0.23
+    },
+    {
+      "id": "changzhou",
+      "number": 36,
+      "city": "常州",
+      "lines": 2,
+      "operationLength": 54.0,
+      "passengerCapacity": 6571000.0,
+      "inStationCapacity": 5509000.0,
+      "passengerStrong": 0.41
+    },
+    {
+      "id": "wenzhou",
+      "number": 37,
+      "city": "温州",
+      "lines": 1,
+      "operationLength": 52.5,
+      "passengerCapacity": 1899000.0,
+      "inStationCapacity": 1605000.0,
+      "passengerStrong": 0.12
+    },
+    {
+      "id": "taiyuan",
+      "number": 38,
+      "city": "太原",
+      "lines": 2,
+      "operationLength": 51.7,
+      "passengerCapacity": 8900000.0,
+      "inStationCapacity": 7549000.0,
+      "passengerStrong": 0.57
+    },
+    {
+      "id": "huhehaote",
+      "number": 39,
+      "city": "呼和浩特",
+      "lines": 2,
+      "operationLength": 49.0,
+      "passengerCapacity": 7228000.0,
+      "inStationCapacity": 5912000.0,
+      "passengerStrong": 0.49
+    },
+    {
+      "id": "haining",
+      "number": 40,
+      "city": "海宁",
+      "lines": 1,
+      "operationLength": 46.4,
+      "passengerCapacity": 1293000.0,
+      "inStationCapacity": 1018000.0,
+      "passengerStrong": 0.09
+    },
+    {
+      "id": "wuhu",
+      "number": 41,
+      "city": "芜湖",
+      "lines": 2,
+      "operationLength": 46.2,
+      "passengerCapacity": 3144000.0,
+      "inStationCapacity": 2672000.0,
+      "passengerStrong": 0.23
+    },
+    {
+      "id": "luoyang",
+      "number": 42,
+      "city": "洛阳",
+      "lines": 2,
+      "operationLength": 43.5,
+      "passengerCapacity": 4767000.0,
+      "inStationCapacity": 3642000.0,
+      "passengerStrong": 0.37
+    },
+    {
+      "id": "kunshan",
+      "number": 43,
+      "city": "昆山",
+      "lines": 2,
+      "operationLength": 43.0,
+      "passengerCapacity": 5239000.0,
+      "inStationCapacity": 3954000.0,
+      "passengerStrong": 0.41
+    },
+    {
+      "id": "wulumuqi",
+      "number": 44,
+      "city": "乌鲁木齐",
+      "lines": 2,
+      "operationLength": 39.5,
+      "passengerCapacity": 4204000.0,
+      "inStationCapacity": 4021000.0,
+      "passengerStrong": 0.42
+    },
+    {
+      "id": "lanzhou",
+      "number": 45,
+      "city": "兰州",
+      "lines": 2,
+      "operationLength": 33.5,
+      "passengerCapacity": 10647000.0,
+      "inStationCapacity": 9209000.0,
+      "passengerStrong": 1.06
+    },
+    {
+      "id": "tianshui",
+      "number": 46,
+      "city": "天水",
+      "lines": 1,
+      "operationLength": 32.4,
+      "passengerCapacity": 464000.0,
+      "inStationCapacity": 464000.0,
+      "passengerStrong": 0.05
+    },
+    {
+      "id": "huangshi",
+      "number": 47,
+      "city": "黄石",
+      "lines": 1,
+      "operationLength": 26.8,
+      "passengerCapacity": 335000.0,
+      "inStationCapacity": 335000.0,
+      "passengerStrong": 0.04
+    },
+    {
+      "id": "huaian",
+      "number": 48,
+      "city": "淮安",
+      "lines": 1,
+      "operationLength": 20.1,
+      "passengerCapacity": 657000.0,
+      "inStationCapacity": 657000.0,
+      "passengerStrong": 0.11
+    },
+    {
+      "id": "jurong",
+      "number": 49,
+      "city": "句容",
+      "lines": 1,
+      "operationLength": 17.3,
+      "passengerCapacity": 730000.0,
+      "inStationCapacity": 520000.0,
+      "passengerStrong": 0.14
+    },
+    {
+      "id": "jiaxing",
+      "number": 50,
+      "city": "嘉兴",
+      "lines": 1,
+      "operationLength": 13.8,
+      "passengerCapacity": 251000.0,
+      "inStationCapacity": 251000.0,
+      "passengerStrong": 0.06
+    },
+    {
+      "id": "wenshan",
+      "number": 51,
+      "city": "文山",
+      "lines": 1,
+      "operationLength": 13.4,
+      "passengerCapacity": 24000.0,
+      "inStationCapacity": 24000.0,
+      "passengerStrong": 0.01
+    },
+    {
+      "id": "honghe",
+      "number": 52,
+      "city": "红河",
+      "lines": 1,
+      "operationLength": 13.4,
+      "operationsSuspended": true
+    },
+    {
+      "id": "xianyang",
+      "number": 53,
+      "city": "咸阳",
+      "lines": 1,
+      "operationLength": 10.7,
+      "passengerCapacity": 2222000.0,
+      "inStationCapacity": 1586000.0,
+      "passengerStrong": 0.69
+    },
+    {
+      "id": "sanya",
+      "number": 54,
+      "city": "三亚",
+      "lines": 1,
+      "operationLength": 8.4,
+      "passengerCapacity": 149000.0,
+      "inStationCapacity": 149000.0,
+      "passengerStrong": 0.07
+    }
+  ],
+  "summaries": [
+    "注1：本表按城市运营里程由大到小排序。运营线路总条数中上海地铁11号线（昆山段）、广佛线和广州地铁7号线（佛山段）、宁句线（句容段）、苏州地铁11号线（昆山段）、西安地铁1号线（咸阳段）不重复计算。",
+    "注2：本表含北京、沈阳、上海、南京、苏州、淮安、嘉兴、青岛、武汉、黄石、广州、深圳、佛山、三亚、成都、红河、文山、天水等城市有轨电车线路，不含大连201和202路、长春54和55路等与社会车辆完全混行的传统电车。",
+    "数据来源：交通运输部"
+  ]
+}
