@@ -1,6 +1,6 @@
 {
   "name": "metro-lcd",
-  "version": "1.7.12",
+  "version": "1.7.13",
   "private": true,
   "engines": {
     "node": "^22.22.3 || ^24.15.0 || ^26.0.0"
