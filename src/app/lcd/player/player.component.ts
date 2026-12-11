@@ -7,6 +7,7 @@ import {
   Output,
   EventEmitter,
   TemplateRef,
+  ChangeDetectionStrategy
 } from '@angular/core';
 
 interface ControlsContext {
@@ -19,6 +20,7 @@ interface ControlsContext {
   selector: 'lcd-player',
   templateUrl: './player.component.html',
   styleUrl: './player.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false,
 })
 export class PlayerComponent implements AfterViewInit, ControlsContext {

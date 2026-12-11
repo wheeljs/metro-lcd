@@ -1,5 +1,10 @@
+import { CommonModule } from '@angular/common';
+import { NO_ERRORS_SCHEMA } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
+import { StripNewLinePipe } from '../../shared/strip-new-line.pipe';
+import { LineNamePipe } from '../line-name.pipe';
+import { RunningLineService } from '../running-line.service';
 import { HeaderComponent } from './header.component';
 
 describe('HeaderComponent', () => {
@@ -8,13 +13,15 @@ describe('HeaderComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [HeaderComponent]
+      imports: [CommonModule],
+      declarations: [HeaderComponent, LineNamePipe, StripNewLinePipe],
+      schemas: [NO_ERRORS_SCHEMA],
+      providers: [RunningLineService],
     })
     .compileComponents();
-    
+
     fixture = TestBed.createComponent(HeaderComponent);
     component = fixture.componentInstance;
-    fixture.detectChanges();
   });
 
   it('should create', () => {

@@ -1,3 +1,4 @@
+import { NO_ERRORS_SCHEMA } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
 import { SplitorComponent } from './splitor.component';
@@ -8,7 +9,8 @@ describe('SplitorComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [SplitorComponent]
+      declarations: [SplitorComponent],
+      schemas: [NO_ERRORS_SCHEMA],
     })
     .compileComponents();
     

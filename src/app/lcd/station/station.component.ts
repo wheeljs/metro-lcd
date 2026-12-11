@@ -1,4 +1,4 @@
-import { Component, ViewEncapsulation, Input } from '@angular/core';
+import { Component, ViewEncapsulation, Input, ChangeDetectionStrategy } from '@angular/core';
 import { faGear } from '@fortawesome/free-solid-svg-icons';
 import { StationStatus, type RunningLine, type RunningLineStation } from '../types';
 import { ContainerConfigService } from '../container-config.service';
@@ -8,6 +8,7 @@ import { ContainerConfigService } from '../container-config.service';
   templateUrl: './station.component.html',
   styleUrl: './station.component.scss',
   encapsulation: ViewEncapsulation.None,
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false,
 })
 export class StationComponent {

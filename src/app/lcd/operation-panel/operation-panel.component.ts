@@ -1,4 +1,4 @@
-import { Component, ViewEncapsulation, Input, TemplateRef } from '@angular/core';
+import { Component, ViewEncapsulation, Input, TemplateRef, ChangeDetectionStrategy } from '@angular/core';
 import { type Observable, map, shareReplay } from 'rxjs';
 import { faAngleDown } from '@fortawesome/free-solid-svg-icons';
 import { MatSlideToggleChange } from '@angular/material/slide-toggle';
@@ -16,6 +16,7 @@ import { ChangelogService } from '../../app/changelog.service';
     '[class.lcd-operation-panel--collapsed]': `collapsed`,
   },
   encapsulation: ViewEncapsulation.None,
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false,
 })
 export class OperationPanelComponent {

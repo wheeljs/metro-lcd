@@ -22,7 +22,7 @@
   >@if (transferrable) {
     <lcd-transfer-icon
       mainColor="var(--line-color)"
-      [transferColor]="station.transfers?.[0]?.color"
+      [transferColor]="$safeNavigationMigration(station.transfers?.[0]?.color)"
     />
   } @else if (config.editing) {
     <fa-icon

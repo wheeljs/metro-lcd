@@ -1,4 +1,4 @@
-import { Component, Input, TemplateRef, ViewChild, LOCALE_ID, Inject, SimpleChanges, AfterViewInit, OnChanges, ChangeDetectorRef, ViewEncapsulation } from '@angular/core';
+import { Component, Input, TemplateRef, ViewChild, LOCALE_ID, Inject, SimpleChanges, AfterViewInit, OnChanges, ChangeDetectorRef, ViewEncapsulation, ChangeDetectionStrategy } from '@angular/core';
 import { formatNumber, formatPercent } from '@angular/common';
 import { BooleanInput } from 'ng-zorro-antd/core/types';
 import { InputBoolean } from 'ng-zorro-antd/core/util';
@@ -25,6 +25,7 @@ const PrefixModes: Record<PrefixMode, { up: IconDefinition; down: IconDefinition
   templateUrl: './statistic-item.component.html',
   styleUrl: './statistic-item.component.scss',
   encapsulation: ViewEncapsulation.None,
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false,
 })
 export class StatisticItemComponent implements OnChanges, AfterViewInit {

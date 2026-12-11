@@ -6,7 +6,9 @@ describe('ContainerConfigService', () => {
   let service: ContainerConfigService;
 
   beforeEach(() => {
-    TestBed.configureTestingModule({});
+    TestBed.configureTestingModule({
+      providers: [ContainerConfigService],
+    });
     service = TestBed.inject(ContainerConfigService);
   });
 

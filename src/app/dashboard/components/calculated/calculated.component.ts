@@ -1,4 +1,4 @@
-import { Component, Input, ViewEncapsulation } from '@angular/core';
+import { Component, Input, ViewEncapsulation, ChangeDetectionStrategy } from '@angular/core';
 import { InputBoolean } from 'ng-zorro-antd/core/util';
 import type { BooleanInput } from 'ng-zorro-antd/core/types';
 import type { NzTooltipDirective } from 'ng-zorro-antd/tooltip';
@@ -9,6 +9,7 @@ import { DashboardIndexContextService } from '../../index/dashboard-index-contex
   templateUrl: './calculated.component.html',
   styleUrl: './calculated.component.scss',
   encapsulation: ViewEncapsulation.None,
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false,
 })
 export class CalculatedComponent {

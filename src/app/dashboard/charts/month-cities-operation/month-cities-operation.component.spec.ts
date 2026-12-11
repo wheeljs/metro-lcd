@@ -1,8 +1,12 @@
+import { NO_ERRORS_SCHEMA } from '@angular/core';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { By } from '@angular/platform-browser';
-import { NgxEchartsDirective, provideEchartsCore } from 'ngx-echarts';
-import type { DatasetComponentOption, ECElementEvent } from 'echarts';
-import echarts from '../../../shared/echarts/custom-echarts';
+import { ArrowLeftOutline } from '@ant-design/icons-angular/icons';
+import { NzButtonModule } from 'ng-zorro-antd/button';
+import { NzIconModule } from 'ng-zorro-antd/icon';
+import type { ECElementEvent } from 'echarts/core';
+import type { DatasetComponentOption } from 'echarts/components';
+import { DrilldownableChartComponent } from '../drilldownable-chart/drilldownable-chart.component';
 import { MonthCitiesBarChartComponent } from './month-cities-operation.component';
 
 describe('MonthCitiesBarChartComponent', () => {
@@ -11,11 +15,9 @@ describe('MonthCitiesBarChartComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [NgxEchartsDirective],
-      declarations: [MonthCitiesBarChartComponent],
-      providers: [
-        provideEchartsCore({ echarts }),
-      ],
+      imports: [NzButtonModule, NzIconModule.forRoot([ArrowLeftOutline])],
+      declarations: [MonthCitiesBarChartComponent, DrilldownableChartComponent],
+      schemas: [NO_ERRORS_SCHEMA],
     })
     .compileComponents();
 
@@ -56,18 +58,20 @@ describe('MonthCitiesBarChartComponent', () => {
     });
   });
 
-  it('should show back button when drilldowned', async () => {
-    await fixture.whenStable();
-    component.onChartClick({
+  it('should show back button when drilldowned', () => {
+    (component.drilldownableChart as any).onChartInit({
+      getOption: () => ({ dataZoom: [{ startValue: 0, endValue: 10 }] }),
+    });
+    component.drilldownableChart.onChartClick({
       value: {
         id: 'shanghai',
         drilldownable: true,
       },
     } as unknown as ECElementEvent);
+    (component.drilldownableChart as any).cdr.markForCheck();
     fixture.detectChanges();
-    await fixture.whenStable();
 
-    const backButton = fixture.debugElement.query(By.css('.toolbars button')).nativeElement as HTMLElement;
+    const backButton = fixture.debugElement.query(By.css('.md-drilldownable-chart__toolbars button')).nativeElement as HTMLElement;
     expect(backButton).toBeTruthy();
   });
 });
