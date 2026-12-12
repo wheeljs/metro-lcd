@@ -1,3 +1,23 @@
+<a name="1.7.13"></a>
+## [1.7.13](https://github.com/wheeljs/metro-lcd/compare/v1.7.12...v1.7.13) (2026-12-11)
+
+
+### Chores
+
+* upgrade to angular 22 ([2c8d6d9](https://github.com/wheeljs/metro-lcd/commit/2c8d6d9))
+
+
+### Features
+
+* **data:** add 2026-11 ([3ab5d7b](https://github.com/wheeljs/metro-lcd/commit/3ab5d7b))
+
+
+### Tests
+
+* migrate to vitest ([97b64ae](https://github.com/wheeljs/metro-lcd/commit/97b64ae))
+
+
+
 <a name="1.7.12"></a>
 ## [1.7.12](https://github.com/wheeljs/metro-lcd/compare/v1.7.11...v1.7.12) (2026-11-11)
 
